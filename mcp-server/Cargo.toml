@@ -18,7 +18,7 @@ tracing = "0.1"
 tracing-subscriber = { version = "0.3", features = ["env-filter"] }
 which = "8.0.2"
 directories = "6"
-metrics = "0.24"
+metrics = "0.25"
 libc = "0.2"
 toml = "1.1"
 semver = "1"
